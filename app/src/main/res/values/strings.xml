@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Smart Study Planner</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_plan">Plan</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_more">More</string>
+    <string name="ai_firebase_notice">Sample offline suggestion. Connect Firebase AI Logic to unlock live Gemini AI study plans.</string>
+    <string name="notification_channel_name">Study Reminders</string>
+    <string name="notification_channel_desc">Alerts for study sessions, homework deadlines, and upcoming exams.</string>
+    <string name="cd_app_hero">Smart Study Planner illustration</string>
+    <string name="cd_empty_study">Empty study desk illustration</string>
+</resources>

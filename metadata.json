@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study Planner",
+  "description": "AI-powered study planner for Class 1 to Class 12 students with smart timetables, Pomodoro timer, homework tracker, exam revision planner, notes, progress charts, reminders, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
